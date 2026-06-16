@@ -1,2 +1,2 @@
-# Sea-Hunt-3D
-Canvas 기반 물고기 슈팅 게임 (보스 + 슬롯 +  score시스템)
+# sea-story-3d
+sea-story-3d 슬롯과 함께라면
